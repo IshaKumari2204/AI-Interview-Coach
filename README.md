@@ -96,8 +96,7 @@ PROJ-GENAI/
 │   ├── public/
 │   ├── vite.config.js
 │   └── package.json
-│
-└── doc.txt                        # Documentation notes
+
 ```
 
 ## Installation
